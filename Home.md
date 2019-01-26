@@ -4,7 +4,7 @@
 <ul>
   <li><a href="https://png2jpg.com/">PNG to JPG</a><span> - converts your PNG images to JPEG format</span></li>
   <li><a href="https://imagecompressor.com/">Optimizilla</a><span> - images optimization</span></li>
-  <li><a href=""></a><span> - </span></li>
-  <li><a href=""></a><span> - </span></li>
+  <li><a href="https://www.remove.bg/">Remove.bg</a><span> - remove background from photo</span></li>
+  <li><a href="https://imageresize.org/">Image Resizer</a><span> - crop, resize, flip and rotate image</span></li>
 </ul>
  
