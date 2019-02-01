@@ -9,6 +9,7 @@
   <li><a href="https://www.pexels.com/" target="_blank">Pexels</a><span> - Photo stock free</span></li>
   <li><a href="https://fontstorage.com/ru/" target="_blank">FontStorage</a><span> - Font stock free</span></li>
   <li><a href="https://ru.fonts2u.com/" target="_blank">Fonts2u</a><span> - Font stock free</span></li>
+  <li><a href="https://onlineconvertfree.com/ru/" target="_blank">OnlineConverter</a><span> - Image converter (expample: png to svg, jpg to bmp and more)</span></li>
 
 </ul>
  
